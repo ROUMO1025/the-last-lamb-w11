@@ -6,8 +6,8 @@
   <meta name="theme-color" content="#121012">
   <meta name="description" content="The Last Lamb final presentation. A Hong Kong school, three chapters, and the design decisions behind the game.">
   <title>The Last Lamb · Final Presentation</title>
-  <link rel="stylesheet" href="deck.css?v=4">
-  <script src="notes-data.js" defer></script>
+  <link rel="stylesheet" href="deck.css?v=5">
+  <script src="notes-data.js?v=5" defer></script>
   <script src="deck.js" defer></script>
 </head>
 <body>
@@ -167,15 +167,28 @@
       </section>
 
       <section class="slide dark perspective" id="perspective" aria-labelledby="perspective-title" hidden>
-        <img class="perspective-still" src="assets/chapel.webp" alt="Current first-person view of the chapel cage">
-        <div class="perspective-shade"></div>
-        <div class="perspective-copy">
-          <p class="eyebrow">Change in art direction</p>
-          <h1 id="perspective-title">Why we moved<br><span>to first person</span></h1>
-          <p>Our 2.5D prototype made the space easy to read, but the distant viewpoint weakened the horror.</p>
-          <p>First person let us limit what Job can see and bring players closer to clues, sound and light.</p>
+        <header class="perspective-head">
+          <img src="assets/wordmark.webp" alt="The Last Lamb">
+          <h1 id="perspective-title">Why first <span>person?</span></h1>
+        </header>
+        <div class="perspective-comparison">
+          <figure>
+            <img src="assets/early-2d.webp" alt="Early 2.5D chapel prototype, with the room visible from above" data-zoom>
+            <figcaption>Early 2.5D</figcaption>
+          </figure>
+          <div class="perspective-arrow" aria-hidden="true"><span>→</span></div>
+          <figure>
+            <img src="assets/first-person-held-slide.png" alt="Current first-person gameplay. Job holds a microscope glass slide against the phone camera at the symbol wall." data-zoom>
+            <figcaption>Current first person</figcaption>
+          </figure>
         </div>
-        <p class="shot-note">Chapel · current build</p>
+        <div class="perspective-takeaway">
+          <p>Layout at a glance</p>
+          <ol class="flow" aria-label="What first person adds">
+            <li>Limited view</li><li>Close examination</li><li>Light &amp; sound cues</li>
+          </ol>
+        </div>
+        <p class="perspective-conclusion">The distant view weakened the horror.</p>
       </section>
 
       <section class="slide dark part-slide part-levels" id="part-levels" aria-labelledby="part-levels-title" hidden>
@@ -293,16 +306,59 @@
       </section>
 
       <section class="slide paper guidance" id="guidance" aria-labelledby="guidance-title" hidden>
-        <div class="guidance-copy">
+        <header class="guidance-head">
           <p class="eyebrow">Systems · Guidance</p>
-          <h1 id="guidance-title">Job thinks<br><span>out loud</span></h1>
-          <p>We started with phone messages and scattered clues. Job’s reactions now give a hint when the player encounters something relevant.</p>
-          <figure><img src="assets/early-phone.webp" alt="Original phone message interface concept by the team" data-zoom><figcaption>Early phone UI concept</figcaption></figure>
+          <h1 id="guidance-title">From floating text <span>to Job’s reactions</span></h1>
+          <p>Job can give more hints as players explore, without breaking the mood.</p>
+        </header>
+        <div class="guidance-comparison">
+          <section aria-labelledby="floating-text-title">
+            <p class="guidance-label">Early build</p>
+            <h2 id="floating-text-title">Floating reminders</h2>
+            <figure class="floating-example">
+              <img src="assets/early-floating-hint.png" alt="Early corridor gameplay with a floating reminder about footsteps at the top of the screen" data-zoom>
+              <figcaption>“Hurried footsteps echo from the end of the corridor.”</figcaption>
+            </figure>
+          </section>
+          <div class="guidance-arrow" aria-hidden="true">→</div>
+          <section aria-labelledby="job-reactions-title">
+            <p class="guidance-label">Dialogue redesign</p>
+            <h2 id="job-reactions-title">Self-talk and expressive portraits</h2>
+            <button class="zoom guidance-expressions" type="button" data-image="assets/job-dialogue-board.png" data-caption="Original Job dialogue and expression board" aria-label="Enlarge the original Job dialogue and expression board">
+              <img src="assets/job-dialogue-board.png" alt="Team design board with calm, afraid, puzzled and angry expressions for Job">
+            </button>
+            <ul class="guidance-emotions" aria-label="Job’s portrait expressions">
+              <li>Calm</li><li>Afraid</li><li>Puzzled</li><li>Angry</li>
+            </ul>
+            <figure class="guidance-dialogue-sample">
+              <div><img src="assets/job-dialogue-board.png" alt="Puzzled Job in the dialogue design: Wait—was that you? …Where did you go?"></div>
+              <figcaption>Job’s expression gives the line an emotional tone.</figcaption>
+            </figure>
+          </section>
         </div>
-        <figure class="guidance-hero">
-          <img src="assets/job-hint.webp" alt="Current build showing Job reacting after picking up the empty kettle" data-zoom>
-          <figcaption><blockquote>“It’s empty. I could catch some of that water.”</blockquote><span>Job · after picking up the kettle</span></figcaption>
-        </figure>
+        <div class="guidance-footer">
+          <section class="guidance-phones" aria-labelledby="guidance-phone-title">
+            <h2 id="guidance-phone-title">Phone UI</h2>
+            <figure>
+              <img src="assets/early-phone.webp" alt="Early phone message screen concepts" data-zoom>
+              <figcaption>Early concept</figcaption>
+            </figure>
+            <span class="phone-arrow" aria-hidden="true">→</span>
+            <figure>
+              <button class="zoom guidance-phone-current" type="button" data-image="assets/current-phone-messages.png" data-caption="Phone message list · current build" aria-label="Enlarge the current in-game phone message list">
+                <img src="assets/current-phone-messages.png" alt="Phone message list in the current build, showing two unread messages from Azazel">
+              </button>
+              <figcaption>Current build</figcaption>
+            </figure>
+          </section>
+          <figure class="guidance-live">
+            <img src="assets/job-hint.webp" alt="Current basement gameplay showing Job’s self-talk when picking up the empty kettle" data-zoom>
+            <figcaption>
+              <p class="guidance-label">Current build · kettle pickup</p>
+              <blockquote>“It’s empty. I could catch some of that water.”</blockquote>
+            </figcaption>
+          </figure>
+        </div>
       </section>
 
       <section class="slide dark clues" id="clues" aria-labelledby="clues-title" hidden>

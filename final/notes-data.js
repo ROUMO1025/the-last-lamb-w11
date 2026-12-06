@@ -68,8 +68,8 @@ window.LAMB_NOTES = [
     "title": "Why First Person",
     "speaker": "Bao Yimeng",
     "seconds": 40,
-    "en": "The 2.5D view made the room easy to read. It also let you see too much of the space at once, which weakened the horror we wanted for this setting. We changed to first-person 3D so the player has to turn a corner, look closer, or follow a sound to find out what is there. That change made light and sound much more important. It also gave us a reason to think carefully about when to interrupt exploration. Wu will show where we did that.",
-    "zh": "2.5D 的视角让房间布局很好懂，但玩家也能一次看清太多空间，和我们想做的恐怖主题有距离。后来我们改成第一人称 3D，让玩家得自己转过拐角、走近东西，或者循着声音过去，才能知道前面有什么。这个改变让光和声音更重要，也让我们开始考虑探索节奏应该什么时候被打断。接下来请吴素描讲它在几个关卡里怎么落地。"
+    "en": "The early 2.5D view let players read most of the room at a glance. That worked for orientation, but the distance weakened the horror. In first person, the player sees only what Job can see. On the right, you can see his hand holding a glass slide to the phone camera at the symbol wall. Examining clues puts the player right next to them, while light and sound help them decide where to look or go next. Wu will show how that shift plays out across the three chapters.",
+    "zh": "早期的 2.5D 可以一眼看清房间布局，找方向很方便，但距离感削弱了恐怖感。改成第一人称后，玩家跟着 Job 的视野走。右边的实机里，能看到他拿着玻片和手机，在符号墙前对齐观察。现在玩家要靠近线索才能检查，也会靠光和声音判断下一步往哪里走。接下来请吴素描讲这套体验在三关里怎么展开。"
   },
   {
     "id": "part-levels",
@@ -116,8 +116,8 @@ window.LAMB_NOTES = [
     "title": "How Job Guides the Player",
     "speaker": "Jiang Jingjun",
     "seconds": 65,
-    "en": "At the start, most of the guidance was on the phone and in separate clues around the rooms. As the puzzles became more involved, we needed a way to make the immediate situation clearer. We gave Job short reactions triggered by what the player just discovered. In this basement capture he has picked up an empty container. His line says, ‘It’s empty. I could catch some of that water.’ It connects the object in his hands to the sound and sight of water in the room, while the player still has to find a place to fill it. The phone still handles messages and photos, and Job’s reactions handle nearby interactions.",
-    "zh": "一开始，大部分指引来自手机和散落在房间里的线索。谜题增加后，我们需要让玩家更容易判断眼前这件事可以怎么继续。于是我们做了 Job 对当前发现的简短自言自语。现在这张地下室实机中，他刚拿起一个空容器，就说可以拿它接刚才看到的水。这句把手上的物品和房间里的水联系起来，找接水位置的工作仍然交给玩家。手机保留短信和拍照的用途，这类现场提示就由 Job 来说。"
+    "en": "In the early build, a line at the top of the screen would describe what just happened. On the left it tells you that footsteps are coming from the end of the corridor. We wanted to add more hints without breaking the mood, so we wrote short reactions for Job when he notices something or picks it up. The dialogue study shows four expressions we designed for him, from calm to angry. In the live basement example, picking up the empty kettle makes Job suggest catching water. That gives players something to try while they still have to find the water. The phone also went from this early message-screen concept to the current in-game interface. It still handles messages and photos while Job reacts to what is happening around him.",
+    "zh": "早期版本会在画面上方弹出一行提醒，左边就是『走廊尽头传来急促的脚步声』。后来我们想在更多地方给玩家提示，又希望玩家留在当时的情境里，所以把现场提醒写成 Job 看到东西或捡到物品时的自言自语。右上是对话设计时做的四种表情，从平静到愤怒。右下是现版地下室，他捡到空水壶，就想到可以用它接水。玩家知道手上的东西可能怎么用，接水位置还要自己找。左下也能看到手机从早期短信界面概念到实装的变化，短信和照片留在手机里，眼前发生的事由 Job 来反馈。"
   },
   {
     "id": "clues",
