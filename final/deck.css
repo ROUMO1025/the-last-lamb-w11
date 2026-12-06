@@ -313,9 +313,9 @@ a { color: inherit; text-underline-offset: .2em; }
 .prototype-aside figcaption { color: #634c48; margin-top: 7px; }
 
 .perspective { background: radial-gradient(ellipse at right bottom, #41121a, #141014 62%); }
-.perspective-head { position: absolute; inset: 52px 77px auto; display: grid; grid-template-columns: 256px 1fr; gap: 39px; align-items: center; }
-.perspective-head > img { width: 100%; height: 91px; object-fit: contain; border-right: 1px solid #bba697; padding-right: 32px; }
-.perspective h1 { font-size: 104px; white-space: nowrap; }
+.perspective-head, .lighting-head { position: absolute; inset: 52px 77px auto; display: grid; grid-template-columns: 256px 1fr; gap: 39px; align-items: center; }
+.perspective-head > img, .lighting-head > img { width: 100%; height: 91px; object-fit: contain; border-right: 1px solid #bba697; padding-right: 32px; }
+.perspective h1, .lighting h1 { font-size: 104px; white-space: nowrap; }
 .perspective-comparison { position: absolute; inset: 197px 77px auto; display: grid; grid-template-columns: 1fr 76px 1fr; }
 .perspective-comparison figure { position: relative; }
 .perspective-comparison .zoom, .perspective-comparison figure > img { height: auto; aspect-ratio: 16 / 9; border: 2px solid #c6b2a1; background: #100d10; }
@@ -483,7 +483,19 @@ a { color: inherit; text-underline-offset: .2em; }
 
 .clues { background: radial-gradient(ellipse at top right, #301517, #121013 58%); }
 .clues h1 { font-size: 83px; }
-.tool-tree { position: absolute; inset: 202px 84px auto; text-align: center; }
+.clue-playtest {
+  position: absolute; inset: 226px 84px auto; padding: 12px 0 14px; display: grid;
+  grid-template-columns: 1.08fr 1fr; gap: 32px; align-items: center; border-block: 1px solid #785058;
+}
+.clue-playtest h2 { color: #ffaba7; font-size: 20px; text-transform: uppercase; letter-spacing: .12em; }
+.clue-playtest p { margin-top: 6px; font-size: 30px; color: #f4e2d2; max-width: 675px; }
+.clue-hud { display: grid; grid-template-columns: 181px 52px 265px; gap: 16px; align-items: center; justify-content: end; }
+.clue-hud .zoom, .clue-hud figure > img { width: 100%; height: 79px; background: #211719; border: 1px solid #8a6461; }
+.clue-hud img { object-fit: contain; }
+.clue-hud figcaption { margin-top: 5px; text-align: center; font-size: 21px; color: #eee1d6; }
+.clue-hud > span, .clue-reader > span { color: #f19a9b; font-size: 32px; text-align: center; }
+.clue-hud > span { margin-bottom: 26px; }
+.tool-tree { position: absolute; inset: 373px 84px auto; text-align: center; }
 .tool-tree .tree-root {
   display: inline-block; position: relative; padding: 5px 31px; border: 1px solid #b5a29b;
   background: #211820; color: #f1ddce; font-size: 25px; font-weight: 700; text-transform: uppercase;
@@ -497,39 +509,89 @@ a { color: inherit; text-underline-offset: .2em; }
   content: ""; position: absolute; inset: -23px 16.05% auto; height: 1px; background: #baa29a;
 }
 .system-map > div {
-  position: relative; min-height: 74px; border: 1px solid #987e7b;
-  background: #201820; padding: 4px 14px 8px;
+  position: relative; min-height: 111px; border: 1px solid #987e7b;
+  background: #201820; display: grid; align-content: center; padding: 8px 16px 11px;
 }
 .system-map > div::before {
   content: ""; position: absolute; left: 50%; bottom: 100%; height: 23px; border-left: 1px solid #baa29a;
 }
-.system-map dt { font-weight: 700; font-size: 31px; text-transform: uppercase; }
-.system-map dt button { padding: 0; border: 0; background: transparent; text-transform: inherit; text-decoration: underline; text-decoration-color: #bd787e; text-decoration-thickness: 1px; text-underline-offset: .17em; }
+.system-map dt { font: 400 32px/1.15 var(--title); text-transform: uppercase; }
+.system-map dt button { padding: 0; border: 0; background: transparent; text-transform: inherit; }
+.system-map dt button::after { content: ""; position: absolute; inset: 0; cursor: zoom-in; }
+.system-map dt button:hover { color: #ffb9b2; }
 .system-map dd { font-size: 22px; color: #dfc6bd; }
-.system-map > .clue-node { background: #782233; border-color: #dd7679; }
-.clue-node::after { content: ""; position: absolute; top: 100%; left: 50%; height: 56px; border-left: 1px solid #cf656b; }
-.clue-pair { position: absolute; inset: 449px 84px auto; display: grid; grid-template-columns: 1fr 1fr; gap: 34px; }
-.clue-pair::before {
-  content: ""; position: absolute; inset: -24px 24.4% auto; height: 24px; border: 1px solid #cf656b; border-bottom: 0;
+.system-map > .clue-node { background: linear-gradient(140deg, #8e2031, #5b1928); border-color: #e68586; }
+.clue-node::after { content: ""; position: absolute; top: 100%; left: 50%; height: 58px; border-left: 1px solid #cf656b; }
+.system-map > .phone-node { text-align: left; padding-left: 117px; }
+.system-map > .bag-node { text-align: left; padding-right: 203px; padding-left: 23px; }
+.tool-preview { position: absolute; top: 50%; transform: translateY(-50%); overflow: hidden; border: 1px solid #a17c72; }
+.tool-preview img { position: absolute; height: auto; max-width: none; }
+.phone-node .tool-preview { left: 25px; width: 67px; height: 103px; border: 0; }
+.phone-node .tool-preview img { width: 227px; left: -159px; top: -22px; }
+.bag-node .tool-preview { right: 17px; width: 177px; height: 48px; }
+.bag-node .tool-preview img { width: 814px; left: -156px; top: -397px; }
+.clue-reader {
+  position: absolute; inset: 627px 84px auto; display: grid;
+  grid-template-columns: 1fr 420px 46px 420px; gap: 19px; align-items: center;
+  border-top: 1px solid #785058; padding-top: 20px;
 }
-.clue-pair figure .zoom, .clue-pair figure > img { height: 313px; background: #0e0c0e; border: 1px solid #c1616c; }
-.clue-pair img { object-fit: contain; }
-.clue-pair figcaption { text-align: center; color: #eee1d6; }
-.clues .clue-summary { position: absolute; inset: auto 84px 34px; text-align: center; font-size: 23px; color: #edb4b5; }
+.clue-reader h2 { font-size: 30px; }
+.clue-reader p { margin-top: 9px; color: #e3c0b7; font-size: 26px; max-width: 330px; }
+.clue-reader figure .zoom, .clue-reader figure > img { height: 176px; background: #0e0c0e; border: 1px solid #9c5c63; }
+.clue-reader img { object-fit: contain; }
+.clue-reader figcaption { margin-top: 6px; text-align: center; color: #eee1d6; font-size: 22px; }
+.clue-reader > span { margin-bottom: 30px; }
 
-.lighting { background: #180e13; }
-.ritual-photo { position: absolute; inset: 0 0 0 auto; width: 1000px !important; height: 900px !important; object-position: center; }
-.lighting-shade { position: absolute; inset: 0; background: linear-gradient(90deg, #150f14 30%, #150f1497 45%, transparent 65%), linear-gradient(0deg, #150b12dd, transparent 27%); }
-.lighting > header { position: absolute; left: 83px; top: 69px; }
-.lighting h1 { font-size: 98px; line-height: 1.01; }
-.light-stages { position: absolute; left: 85px; top: 351px; width: 484px; }
-.light-stages figure { width: 435px; }
-.light-stages figure .zoom, .light-stages figure > img { height: 245px; }
-.light-stages figcaption { color: #e6cdc4; font-size: 21px; }
-.light-stages p { margin-top: 30px; font-size: 26px; color: #ebd0ca; padding-left: 20px; border-left: 3px solid #ae5261; }
-.light-stages strong { color: #ffd1cb; }
-.lighting .light-result { position: absolute; right: 58px; bottom: 52px; width: 675px; background: #241017dc; padding: 19px 25px; border-left: 3px solid #cb6971; font-size: 26px; }
-.lighting .light-result strong { color: #ffbabc; font-size: 21px; }
+.lighting { background: radial-gradient(ellipse at top right, #36151c, #131014 57%); --light-columns: 400px 252px 1fr; }
+.light-stages { position: absolute; inset: 192px 84px auto; display: grid; grid-template-columns: var(--light-columns); gap: 24px; align-items: end; }
+.light-stages figure, .light-ritual-detail { position: relative; }
+.light-stages .zoom, .light-stages figure > img { height: 255px; border: 1px solid #d2b6a8; background: #1c1116; }
+.light-stages .light-lab .zoom, .light-lab > img { height: 324px; }
+.light-stages .light-lab img { object-position: 55% center; }
+.light-stages figcaption, .light-ritual-detail figcaption {
+  position: absolute; inset: auto 0 0; margin: 0; padding: 8px 12px;
+  background: #140e13e8; color: #f7e2d1; font-size: 22px; text-transform: uppercase; pointer-events: none;
+}
+.light-stages .light-finding figcaption {
+  inset: 1px; display: flex; flex-direction: column; justify-content: center;
+  padding: 22px; background: linear-gradient(150deg, #41161bdf, #1e1016b9);
+  font-size: 31px; line-height: 1.13; text-transform: none;
+}
+.light-finding strong {
+  align-self: start; margin-bottom: 16px; padding-bottom: 8px; border-bottom: 1px solid #d4ab9c;
+  font: 400 32px/1 var(--title); letter-spacing: .03em; text-transform: uppercase;
+}
+.lighting .light-ritual-detail { position: absolute; right: 136px; top: 165px; width: 313px; }
+.light-ritual-detail .zoom, .light-ritual-detail > img { height: 211px; border: 2px solid #ecdbc8; background: #1b0c11; box-shadow: 0 8px 24px #0a0509bc; }
+.light-ritual-detail img { object-fit: cover; object-position: 55% 50%; }
+.light-ritual-detail figcaption { font-size: 18px; text-align: center; padding: 6px; }
+.light-timeline {
+  position: absolute; inset: 552px 84px auto; display: grid; grid-template-columns: var(--light-columns); gap: 24px;
+  list-style: none; margin: 0; padding: 26px 0 0;
+}
+.light-timeline::before { content: ""; position: absolute; top: 0; left: 200px; right: 28px; height: 4px; background: #e04c52; }
+.light-timeline::after { content: ""; position: absolute; right: 6px; top: -8px; border-block: 10px solid transparent; border-left: 22px solid #e04c52; }
+.light-timeline li { position: relative; justify-self: center; min-width: 232px; padding: 9px 13px; text-align: center; background: #752332; border: 1px solid #e96365; }
+.light-timeline li::before {
+  content: ""; position: absolute; left: 50%; top: -35px; width: 19px; height: 19px;
+  transform: translateX(-50%); border: 2px solid #f3dfcc; border-radius: 100%; background: #bd323d; z-index: 1;
+}
+.light-timeline li::after { content: ""; position: absolute; left: 50%; bottom: calc(100% + 30px); height: 31px; border-left: 1px solid #dbc6b3; }
+.light-timeline strong { display: block; font: 400 27px/1.13 var(--title); color: #f7e7d5; text-transform: uppercase; }
+.light-timeline span { display: block; color: #f2d5c7; font-size: 21px; margin-top: 4px; }
+.lighting .light-result {
+  position: absolute; inset: 691px 84px auto; display: grid; grid-template-columns: 303px 1fr 344px; gap: 26px;
+  align-items: center; padding-top: 17px; border-top: 1px solid #a17d79;
+}
+.light-result h2 { font-size: 39px; color: #f2e2ce; }
+.light-result h2 span { color: #ff766d; }
+.light-ritual-pair { display: grid; grid-template-columns: 1fr 47px 1fr; align-items: center; gap: 11px; border-inline: 1px solid #79575d; padding-inline: 26px; }
+.light-ritual-pair figure .zoom, .light-ritual-pair figure > img { height: 131px; border: 1px solid #ba938a; background: #1c1215; }
+.light-ritual-pair img { object-fit: contain; }
+.light-ritual-pair figcaption { margin-top: 5px; font-size: 21px; text-align: center; color: #eed9cc; }
+.light-ritual-pair > span { text-align: center; font-size: 30px; color: #ffac9f; margin-bottom: 25px; }
+.light-result h3 { display: inline-block; margin: 0 0 9px; padding: 5px 12px; background: #7d2633; color: #fce3d1; font: 400 27px/1.15 var(--title); text-transform: uppercase; }
+.light-result p { color: #f1ddd1; font-size: 26px; line-height: 1.2; }
 
 .atmosphere { background: #181717; }
 .atmosphere > header { position: absolute; left: 83px; top: 60px; width: 1440px; }

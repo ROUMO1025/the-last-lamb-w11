@@ -6,8 +6,8 @@
   <meta name="theme-color" content="#121012">
   <meta name="description" content="The Last Lamb final presentation. A Hong Kong school, three chapters, and the design decisions behind the game.">
   <title>The Last Lamb · Final Presentation</title>
-  <link rel="stylesheet" href="deck.css?v=7">
-  <script src="notes-data.js?v=5" defer></script>
+  <link rel="stylesheet" href="deck.css?v=8">
+  <script src="notes-data.js?v=8" defer></script>
   <script src="deck.js" defer></script>
 </head>
 <body>
@@ -376,19 +376,34 @@
           <p class="eyebrow">Systems · Clue collection</p>
           <h1 id="clues-title">Where clues <span>go</span></h1>
         </header>
+        <section class="clue-playtest" aria-labelledby="clue-playtest-title">
+          <div>
+            <h2 id="clue-playtest-title">After playtesting</h2>
+            <p>We moved reading materials out of the Bag and into a separate Clues collection.</p>
+          </div>
+          <div class="clue-hud" aria-label="HUD before and after the change">
+            <figure><img src="assets/hud-before-clues.png" alt="Early HUD with Phone and Bag only" data-zoom><figcaption>Early HUD</figcaption></figure>
+            <span aria-hidden="true">→</span>
+            <figure><img src="assets/hud-after-clues.png" alt="Updated HUD with Phone, Clues and Bag as separate tools" data-zoom><figcaption>Clues gets its own slot</figcaption></figure>
+          </div>
+        </section>
         <div class="tool-tree">
           <p class="tree-root">Player tools</p>
           <dl class="system-map" aria-label="Three tools for exploration">
-            <div><dt><button type="button" data-image="assets/phone.webp" data-caption="Phone home screen · current build">Phone</button></dt><dd>Messages and camera</dd></div>
+            <div class="phone-node"><dt><button type="button" data-image="assets/phone.webp" data-caption="Phone home screen · current build">Phone<span class="tool-preview" aria-hidden="true"><img src="assets/phone.webp" alt=""></span></button></dt><dd>Messages and camera</dd></div>
             <div class="clue-node"><dt><button type="button" data-image="assets/fragment.webp" data-caption="Fragment I reader · current build">Clues</button></dt><dd>Revisit story fragments</dd></div>
-            <div><dt><button type="button" data-image="assets/bag.webp" data-caption="Inventory with the glass slide, chalk and offerings · current build">Bag</button></dt><dd>Keys and usable objects</dd></div>
+            <div class="bag-node"><dt><button type="button" data-image="assets/bag.webp" data-caption="Inventory with the glass slide, chalk and offerings · current build">Bag<span class="tool-preview" aria-hidden="true"><img src="assets/bag.webp" alt=""></span></button></dt><dd>Glass slide, chalk and offerings</dd></div>
           </dl>
         </div>
-        <div class="clue-pair">
-          <figure><img src="assets/ui-wireframe.webp" alt="Early reading wireframe with the clue on the left and placeholder text on the right" data-zoom><figcaption>Early wireframe</figcaption></figure>
-          <figure><img src="assets/fragment.webp" alt="Current Fragment I reader with the image and transcription side by side" data-zoom><figcaption>Fragment I · current build</figcaption></figure>
-        </div>
-        <p class="clue-summary">The original fragment and readable text stay side by side.</p>
+        <section class="clue-reader" aria-labelledby="clue-reader-title">
+          <div>
+            <h2 id="clue-reader-title">Inside the Clues reader</h2>
+            <p>The original fragment and its readable text stay side by side.</p>
+          </div>
+          <figure><img src="assets/ui-wireframe.webp" alt="Early reading wireframe with the clue on the left and placeholder text on the right" data-zoom><figcaption>Reading UI wireframe</figcaption></figure>
+          <span aria-hidden="true">→</span>
+          <figure><img src="assets/fragment.webp" alt="Current Fragment I reader with the image and transcription side by side" data-zoom><figcaption>Fragment I · in game</figcaption></figure>
+        </section>
       </section>
 
       <section class="slide dark part-slide part-lighting" id="part-lighting" aria-labelledby="part-lighting-title" hidden>
@@ -402,17 +417,33 @@
       </section>
 
       <section class="slide dark lighting" id="lighting" aria-labelledby="lighting-title" hidden>
-        <img class="ritual-photo" src="assets/ritual.webp" alt="Current ritual inspection with five visible offering locations">
-        <div class="lighting-shade"></div>
-        <header>
-          <p class="eyebrow">Lighting iteration</p>
-          <h1 id="lighting-title">Light the things<br><span>players need</span></h1>
+        <header class="lighting-head">
+          <img src="assets/wordmark.webp" alt="The Last Lamb">
+          <h1 id="lighting-title">Lighting <span>iteration</span></h1>
         </header>
         <div class="light-stages">
-          <figure><img src="assets/whitebox.webp" alt="Early bright whitebox of the level" data-zoom><figcaption>Whitebox · check the layout</figcaption></figure>
-          <p><strong>Early red pass</strong><br>Collectibles and parts of the room became hard to see.</p>
+          <figure class="light-whitebox"><img src="assets/whitebox.webp" alt="Early bright whitebox of the laboratory" data-zoom><figcaption>Laboratory whitebox</figcaption></figure>
+          <figure class="light-finding">
+            <img src="assets/early-red-lab.png" alt="Early red lighting pass in the laboratory" data-zoom>
+            <figcaption><strong>Finding</strong>Pickups became hard to see.</figcaption>
+          </figure>
+          <figure class="light-lab"><img src="assets/lab.webp" alt="Wide view of the laboratory in the current build" data-zoom><figcaption>Current laboratory</figcaption></figure>
         </div>
-        <p class="light-result"><strong>Current build</strong><br>Local lights reveal individual objects. Red light defines the ritual space.</p>
+        <figure class="light-ritual-detail"><img src="assets/ritual.webp" alt="Current close-up of the ritual circle showing all five marked offering slots" data-zoom><figcaption>Five marked offering slots</figcaption></figure>
+        <ol class="light-timeline" aria-label="Lighting development sequence">
+          <li><strong>Whitebox</strong><span>Check the route and layout</span></li>
+          <li><strong>Early red pass</strong><span>Pickups lost in shadow</span></li>
+          <li><strong>Local lighting</strong><span>Light each collectible</span></li>
+        </ol>
+        <div class="light-result">
+          <h2><span>Red light</span> defines the ritual space.</h2>
+          <div class="light-ritual-pair" aria-label="Ritual lighting across builds">
+            <figure><img src="assets/early-ritual.png" alt="Archive screenshot of the ritual in an early build" data-zoom><figcaption>Early ritual build</figcaption></figure>
+            <span aria-hidden="true">→</span>
+            <figure><img src="assets/ritual.webp" alt="Current ritual with brightly marked offering positions" data-zoom><figcaption>Current ritual build</figcaption></figure>
+          </div>
+          <div><h3>Visibility</h3><p>All five offering slots are clearly marked.</p></div>
+        </div>
       </section>
 
       <section class="slide dark atmosphere" id="atmosphere" aria-labelledby="atmosphere-title" hidden>

@@ -124,8 +124,8 @@ window.LAMB_NOTES = [
     "title": "A Place for Clues",
     "speaker": "Jiang Jingjun",
     "seconds": 65,
-    "en": "We also decided where each kind of information belonged. The bag holds physical items you can use, like keys or the glass slide. The clues collection keeps story fragments available for rereading. The phone remains the place for messages and the camera. This gray reading wireframe is from our earlier design. It puts the photographed fragment beside readable text. In the current game you can see the same idea in the Fragment I reader, where the fragment remains visible while you read and you can move between entries. That division keeps the evidence easy to revisit and the usable items easy to find when you’re in the middle of a puzzle. Tang will close with the lighting and atmosphere.",
-    "zh": "我们也重新安排了不同信息该放在哪里。钥匙、玻片等能拿来解谜的物件留在背包。故事碎片放进独立线索收集，玩家可以随时回来读。手机负责短信和相机。左边的灰色阅读图是之前的界面原型，原件照片和可读文字并排。右边是现在实机的 Fragment I，玩家读正文时还能看到碎片，也可以切换条目。这样分以后，想找之前的证据、或者解谜到一半要用物件，都更容易定位。最后请唐羲悦讲灯光和氛围。"
+    "en": "In the early HUD, you can see just two tools: Phone and Bag. After playtesting, we moved reading materials out of the bag and made a separate Clues collection. The phone handles messages and photos, and the bag holds physical puzzle items such as the glass slide, chalk and offerings. In Clues, the player can reopen fragments they have already found. At the bottom, our reader wireframe and the in-game Fragment I show how that works within Clues. In both, the original fragment sits beside readable text, so you can examine the object while you read. Tang will close with our lighting and atmosphere work.",
+    "zh": "右上旧版 HUD 只有手机和背包。试玩过后，我们把阅读物从背包里拆出来，单独做了 Clues。手机继续负责短信和拍照，背包保留玻片、粉笔和供物这些可以拿来解谜的物品。玩家想重新读已经找到的纸片，就打开 Clues。下面两张小图只讲阅读器怎么做，从灰色原型到现在实装的 Fragment I，都把碎片原件和可读正文放在一起，可以边看原件边读。最后请唐羲悦讲灯光和氛围。"
   },
   {
     "id": "part-lighting",
@@ -140,8 +140,8 @@ window.LAMB_NOTES = [
     "title": "Lighting Iteration",
     "speaker": "Tang Xiyue",
     "seconds": 65,
-    "en": "Lighting went through several passes. In the whitebox we could see the layout and check the route. Our early red pass made the room feel more oppressive, but some pickups and parts of the scene became hard to see. We went back to the collectible locations and adjusted their local light one by one. In the current ritual view, the room still falls into shadow, and the circle and all five numbered offering slots are clear enough to use. Later, when the stone appears, a side light briefly draws attention to it and then fades back into the room. We used light to show what to interact with at each moment.",
-    "zh": "灯光改了很多轮。白盒阶段，我们先确保看得清房间布局，能检查路线。早期试过把整个房间压成暗红色，压迫感更强，但有些收集物和场景细节就看不清了。我们回到各个拾取点，逐个调局部光。现在这张仪式实机里，房间四周保留暗部，玩家还是能看清法阵轮廓和五个带编号的供物位置。之后仪式石出现时，一盏侧光会短暂把它照出来，再淡回房间原来的光。每个时机需要操作什么，灯光就帮玩家把视线引过去。"
+    "en": "This timeline shows three steps in our lighting work. We used the whitebox to check the layout and route. The early red pass made the laboratory feel oppressive, but pickups and parts of the scene became hard to see. We adjusted the local light at the collectible locations one by one. The current close-up shows what that balance looks like around the ritual: the room falls into shadow, and all five numbered slots are readable. The smaller frames compare the ritual in an early build with the current one. When the ritual stone appears, a brief side light draws attention to it. That’s another way we use light to guide the next interaction.",
+    "zh": "这条时间线挑了三个阶段。先用白盒检查房间布局和路线，再试了暗红光，让实验室更有压迫感。落地后发现有些收集物和场景细节看不清，就回到各个拾取点，逐个调局部光。右上是现版本的仪式特写，房间保留暗部，五个带编号的供物位置还是能看清。下方两张分别是早期和现在的仪式实机。之后仪式石出现时，侧光还会短暂照亮它，让玩家知道下一步可以看哪里。"
   },
   {
     "id": "atmosphere",
