@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#121012">
   <meta name="description" content="The Last Lamb final presentation. A Hong Kong school, three chapters, and the design decisions behind the game.">
   <title>The Last Lamb · Final Presentation</title>
-  <link rel="stylesheet" href="deck.css?v=3">
+  <link rel="stylesheet" href="deck.css?v=4">
   <script src="notes-data.js" defer></script>
   <script src="deck.js" defer></script>
 </head>
@@ -73,16 +73,30 @@
       </section>
 
       <section class="slide dark game" id="game" aria-labelledby="game-title" hidden>
-        <img class="bleed" src="assets/lab.webp" alt="Current first-person view of the school laboratory">
-        <div class="game-shade"></div>
-        <div class="game-copy">
-          <p class="eyebrow">The game</p>
-          <h1 id="game-title">Find<br><span>Azazel</span></h1>
-          <p>Play as Job in a first-person horror puzzler set in the old wing of a century-old Hong Kong religious school.</p>
+        <div class="game-lab">
+          <img src="assets/lab.webp" alt="Current first-person view of the school laboratory">
         </div>
-        <ol class="game-loop flow" aria-label="Core game loop">
-          <li>Explore</li><li>Collect evidence</li><li>Use objects</li><li>Solve puzzles</li>
-        </ol>
+        <header class="game-copy">
+          <h1 id="game-title">Find <span>Azazel</span></h1>
+          <p class="game-genre">A first-person horror<br>puzzle game</p>
+          <p class="game-premise">Job searches for his missing friend in an abandoned Hong Kong school wing.</p>
+        </header>
+        <figure class="game-still game-gate">
+          <img src="assets/prologue.webp" alt="Job and Azazel at the entrance to the abandoned school wing">
+        </figure>
+        <figure class="game-still game-job">
+          <img src="assets/cover.webp" alt="Job, the player character">
+          <figcaption>Job</figcaption>
+        </figure>
+        <section class="game-loop" aria-labelledby="player-loop-title">
+          <h2 id="player-loop-title">Player<br>loop</h2>
+          <div class="game-cycle">
+            <ol aria-label="Explore, collect clues, use objects, solve puzzles, then explore again">
+              <li>Explore</li><li>Collect<br>clues</li><li>Use<br>objects</li><li>Solve<br>puzzles</li>
+            </ol>
+            <span class="game-cycle-return" aria-hidden="true"></span>
+          </div>
+        </section>
       </section>
 
       <section class="slide dark part-slide part-prototypes" id="part-prototypes" aria-labelledby="part-prototypes-title" hidden>
@@ -132,13 +146,23 @@
           <p class="eyebrow">Prototyping</p>
           <h1 id="prototype-title">From paper to <span>prototype</span></h1>
         </header>
-        <figure class="plan">
-          <div><img src="assets/plan-lab.webp" alt="Original hand-drawn lab plan with handwritten route, clue and offering locations" data-zoom></div>
-          <figcaption>Production sketch · laboratory route, clue locations and offerings</figcaption>
-        </figure>
+        <div class="prototype-archive">
+          <div class="prototype-stack">
+            <div class="prototype-sheet prototype-chapel" aria-hidden="true"><img src="assets/storyboard.webp" alt=""></div>
+            <div class="prototype-sheet prototype-chamber" aria-hidden="true"><div><img src="assets/chapter-two-plan.png" alt=""></div></div>
+            <button class="prototype-sheet prototype-laboratory" type="button" data-image="assets/chapter-one-plan.png" data-caption="Laboratory plan · original sketch" aria-label="Enlarge the original laboratory plan">
+              <img src="assets/chapter-one-plan.png" alt="Hand-drawn laboratory plan with clue and offering locations">
+            </button>
+          </div>
+          <div class="prototype-plan-links" role="group" aria-label="Enlarge original level sketches">
+            <button type="button" data-image="assets/chapter-one-plan.png" data-caption="Laboratory plan · original sketch">Laboratory plan</button>
+            <button type="button" data-image="assets/chapter-two-plan.png" data-caption="Underground chamber plan · original sketch">Underground chamber</button>
+            <button type="button" data-image="assets/storyboard.webp" data-caption="Chapel approach sketch · after the ladder">Chapel approach</button>
+          </div>
+        </div>
         <aside class="prototype-aside">
           <figure><img src="assets/early-2d.webp" alt="Early 2.5D chapel test" data-zoom><figcaption>Early 2.5D chapel experiment</figcaption></figure>
-          <p>The paper plan let us place clues and work out how players would move through the lab.</p>
+          <figure><img src="assets/whitebox.webp" alt="Early whitebox in plain grey geometry" data-zoom><figcaption>Early level whitebox</figcaption></figure>
         </aside>
       </section>
 
@@ -160,7 +184,7 @@
         <header class="part-intro">
           <p class="eyebrow">Part 03</p>
           <h1 id="part-levels-title">Level <span>design</span></h1>
-          <p>Three chapters and the basement pace</p>
+        <p>Three chapters and how the tension changes</p>
         </header>
       </section>
 
@@ -170,13 +194,62 @@
           <h1 id="chapters-title">Three <span>chapters</span></h1>
         </header>
         <ol class="chapter-strip" aria-label="The player’s route through the game">
-          <li class="chapter-lab"><img src="assets/lab.webp" alt="Current laboratory"><div><span>Chapter I</span><h2>Laboratory</h2><p>Read fragments and assemble the ritual.</p></div></li>
-          <li class="chapter-basement"><img src="assets/climb-qe.webp" alt="Current first-person view of the basement ladder"><div><span>Chapter II</span><h2>Basement</h2><p>Place the ritual stone and climb out.</p></div></li>
+          <li class="chapter-lab">
+            <img src="assets/lab.webp" alt="Current laboratory gameplay">
+            <figure class="chapter-sketch"><img src="assets/chapter-one-plan.png" alt="Original Chapter I laboratory plan" data-zoom><figcaption>Laboratory plan · original sketch</figcaption></figure>
+            <div><span>Chapter I</span><h2>Laboratory</h2><p>Read fragments and assemble the ritual.</p></div>
+          </li>
+          <li class="chapter-basement">
+            <img src="assets/switch-on.webp" alt="Current basement gameplay after turning on the light, with the table and candles visible">
+            <figure class="chapter-sketch">
+              <button class="zoom chapter-plan-crop" type="button" data-image="assets/chapter-two-plan.png" data-caption="Underground chamber plan · original sketch" aria-label="Enlarge the original Chapter II underground chamber plan">
+                <img src="assets/chapter-two-plan.png" alt="Original Chapter II underground chamber floor plan with handwritten notes">
+              </button>
+              <figcaption>Underground chamber plan · original sketch</figcaption>
+            </figure>
+            <div><span>Chapter II</span><h2>Basement</h2><p>Find a way through the basement and unlock the ladder.</p></div>
+          </li>
           <li class="chapter-chapel">
-            <img src="assets/chapel.webp" alt="Current chapel cage">
-            <figure class="chapel-approach"><img src="assets/storyboard.webp" alt="Original map sketch of the chapel approach after climbing out of the ladder" data-zoom><figcaption>Chapel approach sketch · after the ladder</figcaption></figure>
+            <img src="assets/chapter-three-stairs.png" alt="Current Chapter III gameplay with skulls lining red-lit stairs toward a red doorway">
+            <figure class="chapter-sketch chapel-approach"><img src="assets/storyboard.webp" alt="Original map sketch of the chapel approach after climbing out of the ladder" data-zoom><figcaption>Chapel approach sketch · after the ladder</figcaption></figure>
             <div><span>Chapter III</span><h2>Chapel</h2><p>Follow the corridor to the cage.</p></div>
           </li>
+        </ol>
+      </section>
+
+      <section class="slide dark pacing" id="pacing" aria-labelledby="pacing-title" hidden>
+        <header class="pacing-head">
+          <p class="eyebrow">Level design</p>
+          <h1 id="pacing-title">How tension <span>builds</span></h1>
+        </header>
+        <p class="pacing-axis">Intended player tension <span>↑</span></p>
+        <svg class="pacing-chart" viewBox="0 0 1432 301" role="img" aria-labelledby="pacing-chart-title pacing-chart-desc">
+          <title id="pacing-chart-title">Designed tension across the three chapters</title>
+          <desc id="pacing-chart-desc">Tension builds in the laboratory, spikes during the basement entry scare, eases during the room puzzles, and reaches its highest point during the ladder QTE. Players get a brief release as they reach the chapel, then the approach to Azazel’s cage builds dread again.</desc>
+          <defs>
+            <linearGradient id="pacing-fill" x2="0" y2="1" gradientUnits="objectBoundingBox">
+              <stop stop-color="#c53746" stop-opacity=".45"/>
+              <stop offset="1" stop-color="#c53746" stop-opacity=".04"/>
+            </linearGradient>
+          </defs>
+          <rect x="366" width="646" height="301" fill="#4d242c" opacity=".26"/>
+          <path class="pacing-grid" d="M0 0H1432 M0 100H1432 M0 200H1432 M0 300H1432 M366 0V301 M1012 0V301"/>
+          <path fill="url(#pacing-fill)" d="M34 249 C120 247 230 204 318 165 C383 136 417 71 455 71 C499 71 497 219 599 219 C714 219 817 47 886 47 C945 47 941 228 1012 228 C1091 228 1114 190 1170 166 S1323 140 1388 110 V300 H34 Z"/>
+          <path class="pacing-curve" d="M34 249 C120 247 230 204 318 165 C383 136 417 71 455 71 C499 71 497 219 599 219 C714 219 817 47 886 47 C945 47 941 228 1012 228 C1091 228 1114 190 1170 166 S1323 140 1388 110"/>
+          <g class="pacing-points">
+            <circle cx="318" cy="165" r="7"/><text x="305" y="143" text-anchor="end">Ritual</text>
+            <circle cx="455" cy="71" r="7"/><text x="455" y="48" text-anchor="middle">Entry scare</text>
+            <circle cx="599" cy="219" r="7"/><text x="599" y="258" text-anchor="middle">Room puzzles</text>
+            <circle cx="886" cy="47" r="8"/><text x="868" y="27" text-anchor="end">Ladder QTE</text>
+            <circle cx="1012" cy="228" r="7"/><text x="1029" y="267">Brief release</text>
+            <circle cx="1388" cy="110" r="7"/><text x="1388" y="84" text-anchor="end">Azazel’s cage</text>
+          </g>
+        </svg>
+        <p class="pacing-route-label">Player progression <span>→</span></p>
+        <ol class="pacing-route" aria-label="Player route by chapter">
+          <li><h2>I · Laboratory</h2><p>Read fragments → align the slide → complete the ritual</p></li>
+          <li><h2>II · Basement</h2><p>Fall and face the shadow → solve room puzzles → climb the ladder</p></li>
+          <li><h2>III · Chapel</h2><p>Catch your breath → follow the red-lit stairs → reach Azazel</p></li>
         </ol>
       </section>
 
@@ -204,7 +277,7 @@
         <div class="route-leader timing-leader" aria-hidden="true"></div>
         <p class="route-key">Added during production</p>
         <ol class="ladder-flow route-map" aria-label="Basement sequence">
-          <li>Explore</li><li class="added">Entry scare</li><li class="added">Q / E climb</li><li class="added">Timed Space</li><li>Exit</li>
+          <li class="added">Entry scare</li><li>Explore &amp; solve</li><li class="added">Q / E climb</li><li class="added">Timed Space</li><li>Exit</li>
         </ol>
         <p class="ladder-feedback">A friend who playtested the build liked both the QTE and the short scares.</p>
       </section>

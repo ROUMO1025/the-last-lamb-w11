@@ -60,8 +60,8 @@ window.LAMB_NOTES = [
     "title": "Paper and First Prototype",
     "speaker": "Bao Yimeng",
     "seconds": 40,
-    "en": "This is our own room sketch. We marked the entrance route, clues, and offering locations around the ritual, so we could check which objects the player would discover in what order. The early school route was also drawn as a sequence. The phone map, shovel, buried box, and key were all part of that paper route. The 2.5D chapel prototype tested whether the space and object placement could be understood on screen.",
-    "zh": "这是我们自己的房间手稿。我们标了入口动线、线索和仪式周围的供物位置，用来检查玩家会先发现什么、再去哪里。早期校园动线也曾画成一条解谜链，手机地图、铲子、埋起来的铁盒和钥匙都在那张纸面方案里。右边的 2.5D 礼拜堂原型则用来测试空间和物件摆放在屏幕上是否容易理解。"
+    "en": "On the left are our paper plans for the lab, the underground chamber, and the chapel approach after the ladder. In the lab, we marked clue and offering locations around the ritual to see what players would discover first. On the right, the 2.5D chapel was an early experiment with viewpoint and art style. The whitebox let us walk through the rooms and check the route before adding the final lighting and details.",
+    "zh": "左边是实验室、地下室和出梯后通往教堂的三张手稿。在实验室的平面图上，我们围绕法阵标了线索和供物的位置，用它来检查玩家会先找到什么。右上是早期的 2.5D 教堂，我们用它尝试视角和画风。右下是白盒，我们可以先走一遍场景、检查动线，再做最终灯光和细节。"
   },
   {
     "id": "perspective",
@@ -83,16 +83,24 @@ window.LAMB_NOTES = [
     "id": "chapters",
     "title": "Three Chapters",
     "speaker": "Wu Su Miao",
-    "seconds": 50,
-    "en": "The current route runs through the lab, the basement, and the chapel. In the lab, you piece together fragments, use the glass slide on the symbol wall, and work your way to the ritual. In the basement, you turn on a light, use dripping water to help a plant, and unlock the ladder. The sketch shows the chapel approach after the climb. The chapel gives you a slower approach and brings you to Azazel’s cage, where the conversation reframes the messages that got you here. The basement is where we changed the pace most visibly.",
-    "zh": "正式版本的主线经过实验室、地下室和礼拜堂。实验室里，玩家读叙事碎片、用玻片解符号墙，再推进到仪式。地下室里，玩家找开关、接滴水给植物浇水，并找到办法解开梯锁。图里的草图画的是爬出梯子后通往礼拜堂的动线。走到礼拜堂，节奏先慢下来，最后在铁笼前见到 Azazel，那段对话会改变玩家对前面短信的理解。这三关里，地下室的节奏改动最明显。"
+    "seconds": 35,
+    "en": "These are the three spaces in the current build, with their original sketches. The laboratory centres on gathering fragments and completing a ritual. In the basement, you turn on the light, solve room puzzles, and unlock the ladder. The last sketch shows the approach to the chapel after the climb. The red-lit stairs take you towards Azazel’s cage, where the conversation changes how you read the earlier messages.",
+    "zh": "这三张是现版实机，右上角配各关的原始手稿。实验室围绕收集碎片和完成仪式展开。到地下室以后，玩家要先找到开关，再解房间机关、打开梯锁。最后一张手稿画的是出梯后通往教堂的路线。沿红光楼梯继续走，玩家会在铁笼前见到 Azazel，那段对话也会改变我们对之前短信的理解。"
+  },
+  {
+    "id": "pacing",
+    "title": "How Tension Builds",
+    "speaker": "Wu Su Miao",
+    "seconds": 30,
+    "en": "This curve shows the tension we aimed for. The lab lets players investigate as unease builds towards the ritual. The fall and entry scare spike the pressure, then the basement puzzles give players time to think. The ladder QTE is the peak. After the climb, players catch their breath, and the red-lit approach to Azazel builds a quieter dread. Here is how we built that middle section.",
+    "zh": "这条曲线画的是我们想要的节奏。实验室让玩家边调查边积累不安。坠落后，黑影突然出现，把紧张感拉高，接下来的地下室解谜给玩家一点思考时间。爬梯 QTE 是最高点。爬出来后可以先喘口气，再沿红光走向 Azazel，紧张感也从操作压力转为对接下来会发生什么的担忧。下面看中间这段是怎么加进去的。"
   },
   {
     "id": "ladder",
     "title": "A Climb Under Pressure",
     "speaker": "Wu Su Miao",
-    "seconds": 80,
-    "en": "Our first plan concentrated on finding clues and solving room puzzles. It had no ladder QTE. As we built and played through the level, we felt that the longer searches needed interruptions to break up the pace. We added a short scare just after the fall into the basement. That is a separate moment, before you reach the ladder. An intermediate version used repeated E presses to break free. For the climb, we added Q and E so the player works hand over hand. When the rung cracks, the game asks for a timed Space input, then returns you to alternating hands. The sketch shows how we pictured that change in viewpoint and input, and the current capture shows how it plays. A friend who tried the game said they liked both the short scares and the QTE. Jiang will show how we handled a different problem, giving the player enough information to keep going.",
+    "seconds": 65,
+    "en": "The first plan was about finding clues and solving room puzzles. Once we could play through it, we felt the long searches needed a change of pace. We added a short scare immediately after the fall, before the player explores the basement. An intermediate version used repeated E presses to break free. For the climb itself, we designed Q and E to alternate hands. When a rung cracks, you have to press Space at the right moment, then go back to climbing. The sketches show how we planned the viewpoint and inputs, and the current capture shows the timing prompt in play. A friend who tried the game told us they liked both the QTE and the short scares. Jiang will explain how the game guides players through the puzzles.",
     "zh": "最初的关卡方案主要是找线索和解房间谜题，还没有爬梯 QTE。实际落地并走通过程后，我们发现较长的搜索段落需要有节奏变化。我们先在坠入地下室后加了一个短惊吓，这是到梯子之前单独发生的一段。中间版本已经试过用连按 E 挣脱的交互。到了梯井，我们让玩家用 Q 和 E 模拟两只手交替攀爬，横档开裂时改做一次有判定区的 Space 输入，通过后再回到两手交替。手稿展示了我们对视角和按键的设想，实机图可以看到最后怎么呈现。有位朋友试玩后说喜欢这些短惊吓和 QTE。接下来请姜静君讲另一个问题，怎么样让玩家在这种氛围里还能跟上解谜。"
   },
   {
