@@ -160,8 +160,8 @@ a { color: inherit; text-underline-offset: .2em; }
 .part-intro .eyebrow { margin-bottom: 12px; }
 .part-intro h1 { position: relative; height: 117px; filter: url(#part-wordmark-alpha); }
 .part-intro h1::before {
-  content: ""; position: absolute; inset: 0; background: #f3e7ce;
-  mask: url("assets/part-wordmarks.png") -37px var(--part-wordmark-top) / 1304px auto no-repeat;
+  content: ""; position: absolute; inset: 0;
+  background: url("assets/part-wordmarks.png") -37px var(--part-wordmark-top) / 1304px auto no-repeat;
 }
 .part-intro h1 > span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .part-intro > p:last-child { margin-top: 22px; color: #ead1c7; font-size: 33px; }
