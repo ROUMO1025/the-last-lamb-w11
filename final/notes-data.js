@@ -20,8 +20,8 @@ window.LAMB_NOTES = [
     "title": "Contents",
     "speaker": "Lin Yuxuan",
     "seconds": 8,
-    "en": "We’ll cover the game, our early prototypes, the three levels, the player systems, and the lighting.",
-    "zh": "我们会讲游戏概览、早期原型、关卡、系统与灯光。"
+    "en": "We’ll cover the game, our early prototypes, the three levels, the player systems, and the lighting and sound.",
+    "zh": "我们会讲游戏概览、早期原型、关卡、系统，以及灯光和声音。"
   },
   {
     "id": "part-game",
@@ -145,18 +145,18 @@ window.LAMB_NOTES = [
   },
   {
     "id": "atmosphere",
-    "title": "Atmosphere in the Final Build",
+    "title": "Sound Builds Tension",
     "speaker": "Tang Xiyue",
     "seconds": 45,
-    "en": "These are two frames from the same camera in the current basement. Before the switch, the small green light gives you a point to move toward. Once the light comes on, you can make out the worktable and its candles. Sound helps mark changes in pace as well. The ladder has separate cues for its reveal, the chase, and the exit. Job’s breathing carries into the next room, giving you a moment to feel that the chase is over.",
-    "zh": "这是现版本地下室同一机位的两张图。关灯时，小小的绿光给玩家一个可以靠近的目标。开灯后，就能辨认出工作台和桌上的蜡烛。节奏变化也用声音来交代。梯子出现、追逐和脱离各有音效，Job 的喘息还会延续到下一个房间，给玩家一点时间感受到追逐结束了。"
+    "en": "We added a low room tone to the basement so the space is still audible between interactions. We also voiced Job’s lines in the prologue so players can hear his side of the story. The ladder chase adds two sounds close to the player: Job’s breathing and heartbeat. As the shadow approaches, the breaths get more forceful and the heartbeat gets louder and faster. The player hears the threat closing in even when they are looking up at the ladder. A final breath carries into the corridor as the pressure eases.",
+    "zh": "地下室加了持续的环境底声，玩家没在操作时也能听到这个空间。序章给 Job 的台词加了配音，让玩家从他的视角进入故事。梯井追逐时，我们又叠上近处的喘息和心跳。黑影越近，喘息越重，心跳越快、越响。玩家抬头爬梯时，光听声音也能感觉到它在逼近。爬出来后，最后一声喘息延续到走廊，紧张感才慢慢落下来。"
   },
   {
     "id": "reflection",
-    "title": "What We Learned",
+    "title": "What We Learned & What’s Next",
     "speaker": "Tang Xiyue",
     "seconds": 20,
-    "en": "The symbol wall brings those decisions together. Players align the glass slide, trace the projected symbols, and complete five paths. Each step gives them something clear to do while the room stays unsettling. Thank you.",
-    "zh": "符号墙把这些设计放在了一起。玩家先对齐玻片，再沿投影的符号描线，完成五条路线。房间依然有压迫感，但每一步都能看清自己该做什么。谢谢大家。"
+    "en": "We learned to vary the pace and give players clearer guidance while building atmosphere. Next, we’ll refine how players pick up and use items, and how the game responds to their actions. Then we plan to release on itch.io, so more people can play it and give us feedback. Thank you.",
+    "zh": "这次我们学到，恐怖感、解谜节奏和清楚的引导可以放在一起。下一步我们会打磨拾取、使用物品时的提示和操作反馈，让玩家知道自己做了什么、接下来怎么试。之后计划把游戏发布到 itch.io，让更多人玩到，也收集新的反馈。谢谢大家。"
   }
 ];

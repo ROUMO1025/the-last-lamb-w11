@@ -6,8 +6,8 @@
   <meta name="theme-color" content="#121012">
   <meta name="description" content="The Last Lamb final presentation. A Hong Kong school, three chapters, and the design decisions behind the game.">
   <title>The Last Lamb · Final Presentation</title>
-  <link rel="stylesheet" href="deck.css?v=9">
-  <script src="notes-data.js?v=8" defer></script>
+  <link rel="stylesheet" href="deck.css?v=10">
+  <script src="notes-data.js?v=10" defer></script>
   <script src="deck.js" defer></script>
 </head>
 <body>
@@ -67,7 +67,7 @@
             <li><a href="#part-prototypes"><span class="part-number">02</span><span><strong>References &amp; prototypes</strong><small>Early art direction and a new viewpoint</small></span><span class="contents-arrow" aria-hidden="true">→</span></a></li>
             <li><a href="#part-levels"><span class="part-number">03</span><span><strong>Level design</strong><small>Three chapters and the basement pace</small></span><span class="contents-arrow" aria-hidden="true">→</span></a></li>
             <li><a href="#part-systems"><span class="part-number">04</span><span><strong>Player systems</strong><small>Job’s guidance and the clue reader</small></span><span class="contents-arrow" aria-hidden="true">→</span></a></li>
-            <li><a href="#part-lighting"><span class="part-number">05</span><span><strong>Lighting &amp; reflection</strong><small>Visibility, atmosphere and lessons learned</small></span><span class="contents-arrow" aria-hidden="true">→</span></a></li>
+            <li><a href="#part-lighting"><span class="part-number">05</span><span><strong>Lighting &amp; reflection</strong><small>Visibility, sound and lessons learned</small></span><span class="contents-arrow" aria-hidden="true">→</span></a></li>
           </ol>
         </nav>
       </section>
@@ -412,7 +412,7 @@
         <header class="part-intro">
           <p class="eyebrow">Part 05</p>
           <h1 id="part-lighting-title"><span>Lighting &amp; reflection</span></h1>
-          <p>Visibility, atmosphere and lessons learned</p>
+          <p>Visibility, sound and lessons learned</p>
         </header>
       </section>
 
@@ -447,38 +447,61 @@
       </section>
 
       <section class="slide dark atmosphere" id="atmosphere" aria-labelledby="atmosphere-title" hidden>
-        <header>
-          <p class="eyebrow">Atmosphere and legibility</p>
-          <h1 id="atmosphere-title">What the switch <span>reveals</span></h1>
-          <p>Same camera in the current build, before and after using the basement switch.</p>
+        <header class="sound-head">
+          <p class="eyebrow">Sound design</p>
+          <h1 id="atmosphere-title">Sound builds <span>tension</span></h1>
         </header>
-        <div class="switch-pair">
-          <figure><img src="assets/switch-off.webp" alt="Current basement with switch off and a faint green locator light" data-zoom><figcaption><strong>Off</strong><span>Job hints that there is a switch.</span></figcaption></figure>
-          <figure><img src="assets/switch-on.webp" alt="The same current view with the switch on, revealing the worktable and candles" data-zoom><figcaption><strong>On</strong><span>The worktable and candles become visible.</span></figcaption></figure>
+        <div class="sound-stage">
+          <div class="sound-foundation">
+            <section aria-labelledby="ambience-title">
+              <h2 id="ambience-title">Environmental ambience</h2>
+              <p>A low room tone continues between interactions in the basement.</p>
+            </section>
+            <section aria-labelledby="voice-title">
+              <h2 id="voice-title">Job’s voice-over</h2>
+              <p>Voiced lines in the prologue let us hear Job’s side of the story.</p>
+            </section>
+          </div>
+          <figure class="sound-chase-still">
+            <img src="assets/sound-ladder-chase.png" alt="Current first-person gameplay with the shadow reaching toward Job in the basement ladder shaft" data-zoom>
+            <figcaption>Basement ladder chase · current build</figcaption>
+          </figure>
         </div>
-        <p class="audio-note">Separate sound cues mark the ladder reveal, chase and exit.</p>
+        <section class="chase-mix" aria-labelledby="chase-mix-title">
+          <h2 id="chase-mix-title">During the chase</h2>
+          <p class="chase-layers">Breathing <span>+</span> heartbeat</p>
+          <p>As the shadow closes in, Job breathes harder and his heartbeat gets faster and louder.</p>
+        </section>
       </section>
 
       <section class="slide dark reflection" id="reflection" aria-labelledby="reflection-title" hidden>
-        <div class="reflection-copy">
+        <header class="reflection-head">
           <p class="eyebrow">Design reflection</p>
-          <h1 id="reflection-title">What we <span>learned</span></h1>
-          <ul class="takeaways">
-            <li>Use QTEs to vary the pace between puzzles.</li>
-            <li>Let Job’s reactions guide players in context.</li>
-            <li>Light key objects so players can act.</li>
-          </ul>
+          <h1 id="reflection-title">What we learned <span>&amp; what’s next</span></h1>
+        </header>
+        <div class="reflection-main">
+          <section class="reflection-takeaways" aria-labelledby="reflection-takeaways-title">
+            <h2 id="reflection-takeaways-title">Design takeaways</h2>
+            <dl>
+              <div><dt>Pacing</dt><dd>Break up stretches of puzzle solving with short chase and QTE sequences.</dd></div>
+              <div><dt>Guidance</dt><dd>Give hints through Job and keep readable clues easy to revisit.</dd></div>
+              <div><dt>Atmosphere</dt><dd>Light key objects so players can act, and use sound to build tension.</dd></div>
+            </dl>
+          </section>
+          <section class="reflection-next" aria-labelledby="reflection-next-title">
+            <h2 id="reflection-next-title">Next build</h2>
+            <p>Polish player interactions</p>
+            <ul>
+              <li>Make picking up and using items easier to understand.</li>
+              <li>Make it clear when an action succeeds or needs another try.</li>
+            </ul>
+          </section>
         </div>
-        <figure class="reflection-proof">
-          <img src="assets/symbol-wall.webp" alt="Current symbol wall with the phone glass aligned and one of five traced paths complete" data-zoom>
-          <figcaption>Symbol wall after alignment · current build</figcaption>
-        </figure>
-        <div class="wall-steps">
-          <h2>The symbol wall in play</h2>
-          <ol>
-            <li>Align the glass slide</li><li>Trace the symbols</li><li>Complete five paths</li>
-          </ol>
-        </div>
+        <section class="reflection-release" aria-labelledby="reflection-release-title">
+          <h2 id="reflection-release-title">Planned public release</h2>
+          <strong>itch.io</strong>
+          <p>Share the game with more players and learn from their feedback.</p>
+        </section>
       </section>
 
     </div>
