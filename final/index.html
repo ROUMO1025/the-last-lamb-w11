@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#121012">
   <meta name="description" content="The Last Lamb final presentation. A Hong Kong school, three chapters, and the design decisions behind the game.">
   <title>The Last Lamb · Final Presentation</title>
-  <link rel="stylesheet" href="deck.css?v=2">
+  <link rel="stylesheet" href="deck.css?v=3">
   <script src="notes-data.js" defer></script>
   <script src="deck.js" defer></script>
 </head>
@@ -19,7 +19,7 @@
         <div class="trailer-shade"></div>
         <div class="trailer-copy">
           <h1 id="trailer-title"><img src="assets/wordmark.webp" alt="The Last Lamb"></h1>
-          <p>Official trailer</p>
+          <p>Final presentation</p>
           <div class="trailer-actions">
             <button class="crimson" type="button" id="play-trailer">▶ <span>Play trailer</span></button>
             <button class="ghost-link" id="start-talk" type="button">Start presentation →</button>
@@ -44,6 +44,34 @@
         </div>
       </section>
 
+      <section class="slide dark contents" id="contents" aria-labelledby="contents-title" hidden>
+        <img class="bleed contents-photo" src="assets/chapel.webp" alt="">
+        <div class="contents-shade"></div>
+        <header class="contents-head">
+          <p class="eyebrow">The Last Lamb · Final presentation</p>
+          <h1 id="contents-title">Contents</h1>
+        </header>
+        <nav class="contents-list" aria-label="Presentation contents">
+          <ol>
+            <li><a href="#part-game"><span class="part-number">01</span><span><strong>Game overview</strong><small>Premise and player loop</small></span><span class="contents-arrow" aria-hidden="true">→</span></a></li>
+            <li><a href="#part-prototypes"><span class="part-number">02</span><span><strong>References &amp; prototypes</strong><small>Early art direction and a new viewpoint</small></span><span class="contents-arrow" aria-hidden="true">→</span></a></li>
+            <li><a href="#part-levels"><span class="part-number">03</span><span><strong>Level design</strong><small>Three chapters and the basement pace</small></span><span class="contents-arrow" aria-hidden="true">→</span></a></li>
+            <li><a href="#part-systems"><span class="part-number">04</span><span><strong>Player systems</strong><small>Job’s guidance and the clue reader</small></span><span class="contents-arrow" aria-hidden="true">→</span></a></li>
+            <li><a href="#part-lighting"><span class="part-number">05</span><span><strong>Lighting &amp; reflection</strong><small>Visibility, atmosphere and lessons learned</small></span><span class="contents-arrow" aria-hidden="true">→</span></a></li>
+          </ol>
+        </nav>
+      </section>
+
+      <section class="slide dark part-slide part-game" id="part-game" aria-labelledby="part-game-title" hidden>
+        <img class="bleed part-photo" src="assets/prologue.webp" alt="">
+        <div class="part-shade"></div>
+        <header class="part-intro">
+          <p class="eyebrow">Part 01</p>
+          <h1 id="part-game-title">Game <span>overview</span></h1>
+          <p>Premise and player loop</p>
+        </header>
+      </section>
+
       <section class="slide dark game" id="game" aria-labelledby="game-title" hidden>
         <img class="bleed" src="assets/lab.webp" alt="Current first-person view of the school laboratory">
         <div class="game-shade"></div>
@@ -57,34 +85,52 @@
         </ol>
       </section>
 
-      <section class="slide paper references" id="references" aria-labelledby="references-title" hidden>
+      <section class="slide dark part-slide part-prototypes" id="part-prototypes" aria-labelledby="part-prototypes-title" hidden>
+        <img class="bleed part-photo" src="assets/early-2d.webp" alt="">
+        <div class="part-shade"></div>
+        <header class="part-intro">
+          <p class="eyebrow">Part 02</p>
+          <h1 id="part-prototypes-title">References &amp; <span>prototypes</span></h1>
+          <p>Early art direction and a new viewpoint</p>
+        </header>
+      </section>
+
+      <section class="slide dark references" id="references" aria-labelledby="references-title" hidden>
         <header class="ref-head">
           <p class="eyebrow">Research and early development</p>
-          <h1 id="references-title">Design references</h1>
+          <h1 id="references-title">Design <span>references</span></h1>
         </header>
-        <div class="reference-text">
-          <div class="reference-entry">
-            <h2>Early art direction</h2>
-            <p><i>Octopath Traveler</i> and <i>Cult of the Lamb</i> helped us discuss 2.5D environments and characters.</p>
-          </div>
-          <div class="reference-entry">
-            <h2>Horror and investigation</h2>
-            <p><a href="https://www.konami.com/games/us/en/topics/2681/" target="_blank" rel="noopener">Silent Hill 2</a> · fog, sound and psychological pressure</p>
-            <p><a href="https://www.kineticgames.co.uk/phasmophobia" target="_blank" rel="noopener">Phasmophobia</a> · gathering evidence with equipment</p>
-          </div>
-          <p class="other-refs">Also discussed by the team · <i>Don’t Starve</i> and <i>Rusty Lake</i></p>
+        <div class="reference-grid">
+          <section aria-labelledby="reference-art">
+            <h2 id="reference-art">Art direction</h2>
+            <figure>
+              <img src="assets/ref-octopath.webp" alt="Official Octopath Traveler screenshot of pixel characters in a three-dimensional town" data-zoom>
+              <figcaption><strong>Octopath Traveler</strong><span>HD-2D environments</span><a href="https://www.nintendo.com/au/games/nintendo-switch/octopath-traveler/" target="_blank" rel="noopener">Nintendo eShop ↗</a></figcaption>
+            </figure>
+            <figure>
+              <img src="assets/ref-cult-lamb.webp" alt="Official Cult of the Lamb screenshot of a stylized settlement" data-zoom>
+              <figcaption><strong>Cult of the Lamb</strong><span>Stylized 2.5D</span><a href="https://store.steampowered.com/app/1313140/Cult_of_the_Lamb/" target="_blank" rel="noopener">Devolver Digital · Steam ↗</a></figcaption>
+            </figure>
+          </section>
+          <section aria-labelledby="reference-horror">
+            <h2 id="reference-horror">Horror and investigation</h2>
+            <figure>
+              <img src="assets/ref-silent-hill.webp" alt="Official Silent Hill 2 screenshot of a street obscured by fog" data-zoom>
+              <figcaption><strong>Silent Hill 2</strong><span>Fog and limited visibility</span><a href="https://store.steampowered.com/app/2124490/SILENT_HILL_2/" target="_blank" rel="noopener">Konami · Steam ↗</a></figcaption>
+            </figure>
+            <figure>
+              <img src="assets/ref-phasmophobia.webp" alt="Official Phasmophobia screenshot with a camera used while investigating a room" data-zoom>
+              <figcaption><strong>Phasmophobia</strong><span>Equipment-based evidence</span><a href="https://www.kineticgames.co.uk/phasmophobia" target="_blank" rel="noopener">Kinetic Games ↗</a></figcaption>
+            </figure>
+          </section>
         </div>
-        <div class="reference-images">
-          <figure class="gate-frame"><img src="assets/ref-gate.webp" alt="Team’s early school gate study" data-zoom><figcaption>School gate</figcaption></figure>
-          <figure class="library-frame"><img src="assets/ref-library.webp" alt="Team’s early library interior study" data-zoom><figcaption>Library</figcaption></figure>
-          <p>Our early scene studies · school gate, worn flooring and library interiors. <a href="https://ocnzky6cxbj5.feishu.cn/wiki/IfkBwhtM6iEgLhkIOWMcpigPnsg" target="_blank" rel="noopener">Feishu board ↗</a></p>
-        </div>
+        <p class="other-refs">Also discussed · <i>Don’t Starve</i> and <i>Rusty Lake</i> <a href="https://ocnzky6cxbj5.feishu.cn/wiki/IfkBwhtM6iEgLhkIOWMcpigPnsg" target="_blank" rel="noopener">Our scene research ↗</a></p>
       </section>
 
       <section class="slide paper prototype" id="prototype" aria-labelledby="prototype-title" hidden>
         <header>
           <p class="eyebrow">Prototyping</p>
-          <h1 id="prototype-title">From paper to prototype</h1>
+          <h1 id="prototype-title">From paper to <span>prototype</span></h1>
         </header>
         <figure class="plan">
           <div><img src="assets/plan-lab.webp" alt="Original hand-drawn lab plan with handwritten route, clue and offering locations" data-zoom></div>
@@ -108,41 +154,75 @@
         <p class="shot-note">Chapel · current build</p>
       </section>
 
+      <section class="slide dark part-slide part-levels" id="part-levels" aria-labelledby="part-levels-title" hidden>
+        <img class="bleed part-photo" src="assets/climb-qe.webp" alt="">
+        <div class="part-shade"></div>
+        <header class="part-intro">
+          <p class="eyebrow">Part 03</p>
+          <h1 id="part-levels-title">Level <span>design</span></h1>
+          <p>Three chapters and the basement pace</p>
+        </header>
+      </section>
+
       <section class="slide dark chapters" id="chapters" aria-labelledby="chapters-title" hidden>
         <header class="chapter-top">
           <p class="eyebrow">Level design</p>
-          <h1 id="chapters-title">Three chapters</h1>
+          <h1 id="chapters-title">Three <span>chapters</span></h1>
         </header>
         <ol class="chapter-strip" aria-label="The player’s route through the game">
           <li class="chapter-lab"><img src="assets/lab.webp" alt="Current laboratory"><div><span>Chapter I</span><h2>Laboratory</h2><p>Read fragments and assemble the ritual.</p></div></li>
           <li class="chapter-basement"><img src="assets/climb-qe.webp" alt="Current first-person view of the basement ladder"><div><span>Chapter II</span><h2>Basement</h2><p>Place the ritual stone and climb out.</p></div></li>
-          <li class="chapter-chapel"><img src="assets/chapel.webp" alt="Current chapel cage"><div><span>Chapter III</span><h2>Chapel</h2><p>Follow the corridor to the cage.</p></div></li>
+          <li class="chapter-chapel">
+            <img src="assets/chapel.webp" alt="Current chapel cage">
+            <figure class="chapel-approach"><img src="assets/storyboard.webp" alt="Original map sketch of the chapel approach after climbing out of the ladder" data-zoom><figcaption>Chapel approach sketch · after the ladder</figcaption></figure>
+            <div><span>Chapter III</span><h2>Chapel</h2><p>Follow the corridor to the cage.</p></div>
+          </li>
         </ol>
       </section>
 
       <section class="slide dark ladder" id="ladder" aria-labelledby="ladder-title" hidden>
-        <img class="ladder-hero" src="assets/climb-space.webp" alt="Current ladder sequence showing the Space timing indicator">
-        <div class="ladder-shade"></div>
-        <div class="ladder-copy">
-          <p class="eyebrow">Level 2 · Basement</p>
-          <h1 id="ladder-title">A climb under<br><span>pressure</span></h1>
-          <p>We added the scare and ladder inputs to break up long stretches of exploration and puzzles.</p>
-        </div>
-        <ol class="ladder-flow flow" aria-label="Basement sequence">
-          <li>Entry scare</li><li>Alternate Q / E</li><li>Time Space</li>
-        </ol>
+        <header class="ladder-copy">
+          <p class="eyebrow">Level design · Chapter II</p>
+          <h1 id="ladder-title">Basement <span>route</span></h1>
+          <p>Early plan · Explore and solve puzzles. We added short bursts of pressure during production.</p>
+        </header>
         <div class="ladder-evidence">
-          <figure><img src="assets/storyboard.webp" alt="Original storyboard for the basement encounter" data-zoom><figcaption>Encounter storyboard</figcaption></figure>
-          <figure><img src="assets/qte-sketch.webp" alt="Original ladder QTE sketch showing the timing gauge" data-zoom><figcaption>Input sketch</figcaption></figure>
-          <figure><img src="assets/basement-scare.webp" alt="Current basement entry scare and E prompt" data-zoom><figcaption>Entry scare · current</figcaption></figure>
+          <figure><img src="assets/basement-scare.webp" alt="Current basement entry scare and E prompt" data-zoom><figcaption>Entry scare · current build</figcaption></figure>
+          <figure>
+            <div class="climb-design-views">
+              <button class="zoom board-mockup" type="button" data-image="assets/climbing-design-board.png" data-caption="Team’s original climbing design board" aria-label="Enlarge the climbing design board">
+                <span><img src="assets/climbing-design-board.png" alt="Original first-person ladder mockup with hands and timing bar"></span>
+              </button>
+              <img src="assets/qte-sketch.webp" alt="Original line drawing of the ladder inputs and timing gauge" data-zoom>
+            </div>
+            <figcaption>Original climbing design sketches</figcaption>
+          </figure>
+          <figure><img src="assets/climb-space.webp" alt="Current ladder sequence showing the Space timing indicator" data-zoom><figcaption>Ladder timing · current build</figcaption></figure>
         </div>
+        <div class="route-leader entry-leader" aria-hidden="true"></div>
+        <div class="route-leader input-leader" aria-hidden="true"></div>
+        <div class="route-leader timing-leader" aria-hidden="true"></div>
+        <p class="route-key">Added during production</p>
+        <ol class="ladder-flow route-map" aria-label="Basement sequence">
+          <li>Explore</li><li class="added">Entry scare</li><li class="added">Q / E climb</li><li class="added">Timed Space</li><li>Exit</li>
+        </ol>
         <p class="ladder-feedback">A friend who playtested the build liked both the QTE and the short scares.</p>
+      </section>
+
+      <section class="slide dark part-slide part-systems" id="part-systems" aria-labelledby="part-systems-title" hidden>
+        <img class="bleed part-photo" src="assets/symbol-wall.webp" alt="">
+        <div class="part-shade"></div>
+        <header class="part-intro">
+          <p class="eyebrow">Part 04</p>
+          <h1 id="part-systems-title">Player <span>systems</span></h1>
+          <p>Job’s guidance and the clue reader</p>
+        </header>
       </section>
 
       <section class="slide paper guidance" id="guidance" aria-labelledby="guidance-title" hidden>
         <div class="guidance-copy">
           <p class="eyebrow">Systems · Guidance</p>
-          <h1 id="guidance-title">Job thinks<br>out loud</h1>
+          <h1 id="guidance-title">Job thinks<br><span>out loud</span></h1>
           <p>We started with phone messages and scattered clues. Job’s reactions now give a hint when the player encounters something relevant.</p>
           <figure><img src="assets/early-phone.webp" alt="Original phone message interface concept by the team" data-zoom><figcaption>Early phone UI concept</figcaption></figure>
         </div>
@@ -152,20 +232,34 @@
         </figure>
       </section>
 
-      <section class="slide paper clues" id="clues" aria-labelledby="clues-title" hidden>
+      <section class="slide dark clues" id="clues" aria-labelledby="clues-title" hidden>
         <header>
           <p class="eyebrow">Systems · Clue collection</p>
-          <h1 id="clues-title">Clues get their own reader</h1>
+          <h1 id="clues-title">Where clues <span>go</span></h1>
         </header>
+        <div class="tool-tree">
+          <p class="tree-root">Player tools</p>
+          <dl class="system-map" aria-label="Three tools for exploration">
+            <div><dt><button type="button" data-image="assets/phone.webp" data-caption="Phone home screen · current build">Phone</button></dt><dd>Messages and camera</dd></div>
+            <div class="clue-node"><dt><button type="button" data-image="assets/fragment.webp" data-caption="Fragment I reader · current build">Clues</button></dt><dd>Revisit story fragments</dd></div>
+            <div><dt><button type="button" data-image="assets/bag.webp" data-caption="Inventory with the glass slide, chalk and offerings · current build">Bag</button></dt><dd>Keys and usable objects</dd></div>
+          </dl>
+        </div>
         <div class="clue-pair">
-          <figure><img src="assets/ui-wireframe.webp" alt="Early reading wireframe with the clue on the left and placeholder text on the right" data-zoom><figcaption>Original reading wireframe</figcaption></figure>
+          <figure><img src="assets/ui-wireframe.webp" alt="Early reading wireframe with the clue on the left and placeholder text on the right" data-zoom><figcaption>Early wireframe</figcaption></figure>
           <figure><img src="assets/fragment.webp" alt="Current Fragment I reader with the image and transcription side by side" data-zoom><figcaption>Fragment I · current build</figcaption></figure>
         </div>
-        <dl class="system-map" aria-label="Three tools for exploration">
-          <div><dt><button type="button" data-image="assets/phone.webp" data-caption="Phone home screen · current build">Phone</button></dt><dd>Messages and camera</dd></div>
-          <div><dt><button type="button" data-image="assets/fragment.webp" data-caption="Fragment I reader · current build">Clues</button></dt><dd>Story fragments and their text</dd></div>
-          <div><dt><button type="button" data-image="assets/bag.webp" data-caption="Inventory with the glass slide, chalk and offerings · current build">Bag</button></dt><dd>Keys and usable objects</dd></div>
-        </dl>
+        <p class="clue-summary">The original fragment and readable text stay side by side.</p>
+      </section>
+
+      <section class="slide dark part-slide part-lighting" id="part-lighting" aria-labelledby="part-lighting-title" hidden>
+        <img class="bleed part-photo" src="assets/ritual.webp" alt="">
+        <div class="part-shade"></div>
+        <header class="part-intro">
+          <p class="eyebrow">Part 05</p>
+          <h1 id="part-lighting-title">Lighting &amp; <span>reflection</span></h1>
+          <p>Visibility, atmosphere and lessons learned</p>
+        </header>
       </section>
 
       <section class="slide dark lighting" id="lighting" aria-labelledby="lighting-title" hidden>
@@ -173,7 +267,7 @@
         <div class="lighting-shade"></div>
         <header>
           <p class="eyebrow">Lighting iteration</p>
-          <h1 id="lighting-title">Light the things<br>players need</h1>
+          <h1 id="lighting-title">Light the things<br><span>players need</span></h1>
         </header>
         <div class="light-stages">
           <figure><img src="assets/whitebox.webp" alt="Early bright whitebox of the level" data-zoom><figcaption>Whitebox · check the layout</figcaption></figure>
@@ -185,7 +279,7 @@
       <section class="slide dark atmosphere" id="atmosphere" aria-labelledby="atmosphere-title" hidden>
         <header>
           <p class="eyebrow">Atmosphere and legibility</p>
-          <h1 id="atmosphere-title">What the switch reveals</h1>
+          <h1 id="atmosphere-title">What the switch <span>reveals</span></h1>
           <p>Same camera in the current build, before and after using the basement switch.</p>
         </header>
         <div class="switch-pair">
@@ -198,7 +292,7 @@
       <section class="slide dark reflection" id="reflection" aria-labelledby="reflection-title" hidden>
         <div class="reflection-copy">
           <p class="eyebrow">Design reflection</p>
-          <h1 id="reflection-title">What we learned</h1>
+          <h1 id="reflection-title">What we <span>learned</span></h1>
           <ul class="takeaways">
             <li>Use QTEs to vary the pace between puzzles.</li>
             <li>Let Job’s reactions guide players in context.</li>
@@ -209,10 +303,10 @@
           <img src="assets/symbol-wall.webp" alt="Current symbol wall with the phone glass aligned and one of five traced paths complete" data-zoom>
           <figcaption>Symbol wall after alignment · current build</figcaption>
         </figure>
-        <div class="workflow">
-          <h2>How we worked · the symbol wall</h2>
-          <ol class="flow" aria-label="Team and Codex workflow">
-            <li>Explore three options</li><li>Team selects C</li><li>Integrate with Codex</li><li>Check alignment and five paths</li>
+        <div class="wall-steps">
+          <h2>The symbol wall in play</h2>
+          <ol>
+            <li>Align the glass slide</li><li>Trace the symbols</li><li>Complete five paths</li>
           </ol>
         </div>
       </section>

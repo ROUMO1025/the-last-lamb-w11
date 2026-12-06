@@ -16,12 +16,36 @@ window.LAMB_NOTES = [
     "zh": "大家好，我们是《The Last Lamb》的制作团队。我是林雨璇，和包苡萌一起负责关卡设计。姜静君负责开发，也和唐羲悦、吴素描一起参与美术。接下来我们会用原型和现在的实机，讲几个真正改变了玩家体验的设计决定。"
   },
   {
+    "id": "contents",
+    "title": "Contents",
+    "speaker": "Lin Yuxuan",
+    "seconds": 8,
+    "en": "We’ll cover the game, our early prototypes, the three levels, the player systems, and the lighting.",
+    "zh": "我们会讲游戏概览、早期原型、关卡、系统与灯光。"
+  },
+  {
+    "id": "part-game",
+    "title": "Part 01 · Game overview",
+    "speaker": "Lin Yuxuan",
+    "seconds": 0,
+    "en": "Show briefly, then advance to the game premise.",
+    "zh": "停留一拍后进入游戏概览。"
+  },
+  {
     "id": "game",
     "title": "The Game",
     "speaker": "Lin Yuxuan",
-    "seconds": 45,
-    "en": "The Last Lamb is a first-person horror puzzle game. You play Job, a student looking for his missing friend Azazel in the abandoned wing of a century-old religious school in Hong Kong. You search a room, read a clue, try an object, and use what you learn to open the next space. The messages seem to help at first, but the further you go, the harder it is to trust what you’re being told. Bao will take us back to the first version.",
-    "zh": "《The Last Lamb》是一款第一人称恐怖解谜游戏。玩家扮演学生 Job，在香港一所百年宗教学校的废弃旧翼寻找失踪好友 Azazel。玩的时候，你先调查房间，再读线索、尝试使用物品，用解开的机关进入下一处空间。最开始短信看起来在帮你，越往里走，玩家越难确定该相信什么。下面请包苡萌讲我们的第一版是怎么开始的。"
+    "seconds": 37,
+    "en": "The Last Lamb is a first-person horror puzzle game. You play Job, a student looking for his missing friend Azazel in the abandoned wing of a century-old Hong Kong religious school. You investigate each room, collect clues, and use objects to unlock the next space. The messages seem helpful at first, but grow harder to trust. Bao will take us back to the first prototype.",
+    "zh": "《The Last Lamb》是一款第一人称恐怖解谜游戏。玩家扮演学生 Job，在香港一所百年宗教学校的废弃旧翼寻找失踪好友 Azazel。你需要调查房间、收集线索并使用物品，才能打开下一处空间。最初短信看起来在帮你，之后却越来越难信任。下面请包苡萌介绍最初的原型。"
+  },
+  {
+    "id": "part-prototypes",
+    "title": "Part 02 · References & prototypes",
+    "speaker": "Bao Yimeng",
+    "seconds": 0,
+    "en": "Show during the handoff to Bao, then advance to the references.",
+    "zh": "交给包苡萌时显示，再进入参考页。"
   },
   {
     "id": "references",
@@ -48,12 +72,20 @@ window.LAMB_NOTES = [
     "zh": "2.5D 的视角让房间布局很好懂，但玩家也能一次看清太多空间，和我们想做的恐怖主题有距离。后来我们改成第一人称 3D，让玩家得自己转过拐角、走近东西，或者循着声音过去，才能知道前面有什么。这个改变让光和声音更重要，也让我们开始考虑探索节奏应该什么时候被打断。接下来请吴素描讲它在几个关卡里怎么落地。"
   },
   {
+    "id": "part-levels",
+    "title": "Part 03 · Level design",
+    "speaker": "Wu Su Miao",
+    "seconds": 0,
+    "en": "Show during the handoff to Wu, then advance to the three chapters.",
+    "zh": "交给吴素描时显示，再进入三关路线。"
+  },
+  {
     "id": "chapters",
     "title": "Three Chapters",
     "speaker": "Wu Su Miao",
     "seconds": 50,
-    "en": "The current route runs through the lab, the basement, and the chapel. In the lab, you piece together fragments, use the glass slide on the symbol wall, and work your way to the ritual. In the basement, you turn on a light, use the dripping water to help a plant, and find a way to unlock the ladder. The chapel gives you a slower approach and brings you to Azazel’s cage, where the conversation reframes the messages that got you here. The basement is where we changed the pace most visibly.",
-    "zh": "正式版本的主线经过实验室、地下室和礼拜堂。实验室里，玩家读叙事碎片、用玻片解符号墙，再推进到仪式。地下室里，玩家找开关、接滴水给植物浇水，并找到办法解开梯锁。走到礼拜堂，节奏先慢下来，最后在铁笼前见到 Azazel，那段对话会改变玩家对前面短信的理解。这三关里，地下室的节奏改动最明显。"
+    "en": "The current route runs through the lab, the basement, and the chapel. In the lab, you piece together fragments, use the glass slide on the symbol wall, and work your way to the ritual. In the basement, you turn on a light, use dripping water to help a plant, and unlock the ladder. The sketch shows the chapel approach after the climb. The chapel gives you a slower approach and brings you to Azazel’s cage, where the conversation reframes the messages that got you here. The basement is where we changed the pace most visibly.",
+    "zh": "正式版本的主线经过实验室、地下室和礼拜堂。实验室里，玩家读叙事碎片、用玻片解符号墙，再推进到仪式。地下室里，玩家找开关、接滴水给植物浇水，并找到办法解开梯锁。图里的草图画的是爬出梯子后通往礼拜堂的动线。走到礼拜堂，节奏先慢下来，最后在铁笼前见到 Azazel，那段对话会改变玩家对前面短信的理解。这三关里，地下室的节奏改动最明显。"
   },
   {
     "id": "ladder",
@@ -62,6 +94,14 @@ window.LAMB_NOTES = [
     "seconds": 80,
     "en": "Our first plan concentrated on finding clues and solving room puzzles. It had no ladder QTE. As we built and played through the level, we felt that the longer searches needed interruptions to break up the pace. We added a short scare just after the fall into the basement. That is a separate moment, before you reach the ladder. An intermediate version used repeated E presses to break free. For the climb, we added Q and E so the player works hand over hand. When the rung cracks, the game asks for a timed Space input, then returns you to alternating hands. The sketch shows how we pictured that change in viewpoint and input, and the current capture shows how it plays. A friend who tried the game said they liked both the short scares and the QTE. Jiang will show how we handled a different problem, giving the player enough information to keep going.",
     "zh": "最初的关卡方案主要是找线索和解房间谜题，还没有爬梯 QTE。实际落地并走通过程后，我们发现较长的搜索段落需要有节奏变化。我们先在坠入地下室后加了一个短惊吓，这是到梯子之前单独发生的一段。中间版本已经试过用连按 E 挣脱的交互。到了梯井，我们让玩家用 Q 和 E 模拟两只手交替攀爬，横档开裂时改做一次有判定区的 Space 输入，通过后再回到两手交替。手稿展示了我们对视角和按键的设想，实机图可以看到最后怎么呈现。有位朋友试玩后说喜欢这些短惊吓和 QTE。接下来请姜静君讲另一个问题，怎么样让玩家在这种氛围里还能跟上解谜。"
+  },
+  {
+    "id": "part-systems",
+    "title": "Part 04 · Player systems",
+    "speaker": "Jiang Jingjun",
+    "seconds": 0,
+    "en": "Show during the handoff to Jiang, then advance to the guide system.",
+    "zh": "交给姜静君时显示，再进入提示系统。"
   },
   {
     "id": "guidance",
@@ -78,6 +118,14 @@ window.LAMB_NOTES = [
     "seconds": 65,
     "en": "We also decided where each kind of information belonged. The bag holds physical items you can use, like keys or the glass slide. The clues collection keeps story fragments available for rereading. The phone remains the place for messages and the camera. This gray reading wireframe is from our earlier design. It puts the photographed fragment beside readable text. In the current game you can see the same idea in the Fragment I reader, where the fragment remains visible while you read and you can move between entries. That division keeps the evidence easy to revisit and the usable items easy to find when you’re in the middle of a puzzle. Tang will close with the lighting and atmosphere.",
     "zh": "我们也重新安排了不同信息该放在哪里。钥匙、玻片等能拿来解谜的物件留在背包。故事碎片放进独立线索收集，玩家可以随时回来读。手机负责短信和相机。左边的灰色阅读图是之前的界面原型，原件照片和可读文字并排。右边是现在实机的 Fragment I，玩家读正文时还能看到碎片，也可以切换条目。这样分以后，想找之前的证据、或者解谜到一半要用物件，都更容易定位。最后请唐羲悦讲灯光和氛围。"
+  },
+  {
+    "id": "part-lighting",
+    "title": "Part 05 · Lighting & reflection",
+    "speaker": "Tang Xiyue",
+    "seconds": 0,
+    "en": "Show during the handoff to Tang, then advance to lighting.",
+    "zh": "交给唐羲悦时显示，再进入灯光迭代。"
   },
   {
     "id": "lighting",
@@ -100,7 +148,7 @@ window.LAMB_NOTES = [
     "title": "What We Learned",
     "speaker": "Tang Xiyue",
     "seconds": 20,
-    "en": "For the symbol wall, we discussed variants with Codex, chose C as a team, and checked the slide alignment and five puzzle routes in Godot. That pattern helped us turn an idea into something we could play and evaluate. Thank you.",
-    "zh": "符号墙就是一个例子。我们和 Codex 一起讨论了不同做法，组内选了 C，再到 Godot 里检查玻片对齐和五条解谜路线。把想法做成能玩的版本，我们才有办法判断它对体验的影响。谢谢大家。"
+    "en": "The symbol wall brings those decisions together. Players align the glass slide, trace the projected symbols, and complete five paths. Each step gives them something clear to do while the room stays unsettling. Thank you.",
+    "zh": "符号墙把这些设计放在了一起。玩家先对齐玻片，再沿投影的符号描线，完成五条路线。房间依然有压迫感，但每一步都能看清自己该做什么。谢谢大家。"
   }
 ];

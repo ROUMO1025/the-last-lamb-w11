@@ -45,7 +45,7 @@ function updateNotes() {
   heading.textContent = title;
   meta.textContent = activeIndex === 0
     ? "3:00 trailer · Outside the timed presentation"
-    : `${note?.speaker ?? ""} · ${formatTime(note?.seconds ?? 0)} · Slide ${activeIndex} of ${slides.length - 1}`;
+    : `${note?.speaker ?? ""} · ${note?.seconds === 0 ? "Part transition" : formatTime(note?.seconds ?? 0)} · Slide ${activeIndex} of ${slides.length - 1}`;
   body.lang = noteLanguage === "zh" ? "zh-Hans" : "en";
   const lines = (note?.[noteLanguage] ?? "").split(/\n+/).filter(Boolean);
   body.replaceChildren(...lines.map(line => {
